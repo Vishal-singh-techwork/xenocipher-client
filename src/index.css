@@ -1,0 +1,9 @@
+/* Default Vite styles removed to avoid conflict with original Xenocipher styles */
+
+.pt-0 {
+    padding-top: 0 !important;
+}
+
+.pb-0 {
+    padding-bottom: 0 !important;
+}

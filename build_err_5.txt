@@ -1,0 +1,62 @@
+﻿
+> xenocipher.com@0.0.0 build
+> vite build
+
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 143 modules transformed.
+node.exe : [31mΓ£ù[39m Build failed in 
+999ms
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" 
+"C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified 
+   : ([31mΓ£ù[39m Build failed in 999ms  
+  :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeComman 
+   dError
+ 
+[31merror during build:
+[31m[vite-plugin-pwa:build] [plugin 
+vite-plugin-pwa:build] 
+src/pages/Services.jsx: There was an error 
+during the build:
+  Could not resolve 
+"../components/FeatureOne" from 
+"src/pages/Services.jsx"
+Additionally, handling the error in the 
+'buildEnd' hook caused the following error:
+  Could not resolve 
+"../components/FeatureOne" from 
+"src/pages/Services.jsx"[31m
+file: [36mC:/xenocipherprop/xenocipher.com
+/src/pages/Services.jsx[31m
+    at getRollupError (file:///C:/xenociphe
+rprop/xenocipher.com/node_modules/vite/node
+_modules/rollup/dist/es/shared/parseAst.js:
+402:41)
+    at file:///C:/xenocipherprop/xenocipher
+.com/node_modules/vite/node_modules/rollup/
+dist/es/shared/node-entry.js:23444:39
+    at async catchUnfinishedHookActions (fi
+le:///C:/xenocipherprop/xenocipher.com/node
+_modules/vite/node_modules/rollup/dist/es/s
+hared/node-entry.js:22902:16)
+    at async rollupInternal (file:///C:/xen
+ocipherprop/xenocipher.com/node_modules/vit
+e/node_modules/rollup/dist/es/shared/node-e
+ntry.js:23427:5)
+    at async buildEnvironment (file:///C:/x
+enocipherprop/xenocipher.com/node_modules/v
+ite/dist/node/chunks/config.js:33541:12)
+    at async Object.build (file:///C:/xenoc
+ipherprop/xenocipher.com/node_modules/vite/
+dist/node/chunks/config.js:33900:19)
+    at async Object.buildApp (file:///C:/xe
+nocipherprop/xenocipher.com/node_modules/vi
+te/dist/node/chunks/config.js:33897:153)
+    at async CAC.<anonymous> (file:///C:/xe
+nocipherprop/xenocipher.com/node_modules/vi
+te/dist/node/cli.js:629:3)[39m

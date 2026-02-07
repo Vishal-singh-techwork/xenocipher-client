@@ -1,0 +1,99 @@
+/* Default Vite styles removed to avoid conflict with original Xenocipher styles */
+
+/* Fix for Product Details Size Selection - Allow width to grow for longer text like "Standard" */
+.product-details__select-size ul li {
+    width: auto !important;
+    height: auto !important;
+    margin-bottom: 10px;
+}
+
+.product-details__select-size ul li label {
+    width: auto !important;
+    height: 35px;
+    /* Keep height fixed for consistency */
+    padding: 0 15px;
+    /* Add padding for text */
+    min-width: 45px;
+    /* Minimum width for small sizes like S, M */
+}
+
+/* Ensure the border/background element stretches */
+.product-details__select-size ul li input[type=radio]+label i {
+    width: 100% !important;
+}
+
+/* Ensure the radio input covers the whole area */
+.product-details__select-size ul li input[type=radio] {
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    z-index: 2;
+    /* Bring to front */
+}
+
+/* -------------------------------------------------------------------------
+   Additional Information (Details Product) Table Styling
+   Matches website theme color (Dark Blue) with White text
+   ------------------------------------------------------------------------- */
+
+/* Force clean dark background for the entire tab content area */
+.product-details__tab-content-inner {
+    background-color: var(--techguru-black, #0B192C) !important;
+    /* Authentic Theme Dark Blue */
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    /* Very subtle border */
+    padding: 30px !important;
+}
+
+/* Table container styling */
+.additional-info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+}
+
+/* Table rows with bottom border */
+.additional-info-table tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    /* Subtle divider */
+}
+
+.additional-info-table tr:last-child {
+    border-bottom: none;
+}
+
+/* Table header cell (Attribute Name) */
+.additional-info-table th {
+    text-align: left;
+    padding: 15px 0;
+    width: 25%;
+    font-weight: 700;
+    color: var(--techguru-white, #ffffff);
+    /* Theme White */
+    font-size: 16px;
+    vertical-align: middle;
+}
+
+/* Table data cell (Attribute Value) */
+.additional-info-table td {
+    padding: 15px 0;
+    color: rgba(255, 255, 255, 0.9);
+    /* High contrast white for readability */
+    font-size: 16px;
+    vertical-align: middle;
+}
+
+/* Tags styling in table */
+.additional-info-table .tag-badge {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.08);
+    /* Light transparent bg */
+    color: var(--techguru-white, #ffffff);
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-right: 8px;
+    margin-bottom: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
